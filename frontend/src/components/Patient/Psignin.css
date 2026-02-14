@@ -1,0 +1,109 @@
+
+.signup-container {
+  max-width: 600px;
+  margin: 5rem auto;
+  padding: 3rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 100%; 
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.signup-header {
+  text-align: center;
+}
+
+.signup-icon {
+  background-color: #f1f8f6;
+  border-radius: 50%;
+  display: inline-block;
+  padding: 15px;
+}
+
+.signup-form {
+  margin-top: 2rem;
+}
+
+.input-group {
+  margin-bottom: 1.5rem;
+}
+
+.signup-form label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #495057;
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 1.2rem;
+  border-radius: 5px;
+  border: 1px solid #ced4da;
+  font-size: 1rem;
+  background-color: #f8f9fa;
+}
+
+.signup-form input:focus {
+  border-color: #28a745;  /* Green border when focused */
+  outline: none;
+}
+
+.btn {
+  background-color: #28a745;
+  color: #ffffff;
+  border: none;
+  font-size: 1.1rem;
+  padding: 1.2rem;
+  border-radius: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #218838; /* Darker green on hover */
+}
+
+.message {
+  color: #e74c3c;
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.footer-text p {
+  margin-top: 1rem;
+  color: #495057;
+}
+
+.footer-text .link-text {
+  text-decoration: none;
+  color: #28a745;
+}
+
+.footer-text .link-text:hover {
+  text-decoration: underline;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+  .signup-container {
+    margin: 3rem 1rem;
+    padding: 2rem;
+  }
+
+  .signup-header h2 {
+    font-size: 1.8rem;
+  }
+
+  .signup-form input {
+    padding: 1rem;
+  }
+
+  .btn {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+}
+

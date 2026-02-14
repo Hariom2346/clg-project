@@ -1,0 +1,79 @@
+/* General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+  }
+  
+  a {
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+  
+  a:hover {
+    color: #198754; 
+    transform: translateY(-2px);
+  }
+  
+  /* Navbar */
+  .navbar {
+    padding: 1rem 0;
+  }
+  
+  .nav-link {
+    font-size: 1.1rem;
+    color: #333 !important;
+  }
+  
+  .nav-link:hover {
+    color: #198754 !important;
+  }
+  
+  /* Hero Section */
+  section.py-5.text-center {
+    color: #495057;
+  }
+  
+  .btn-success {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .btn-success:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Features Section */
+  .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card-body h3 {
+    font-weight: 700;
+    color: #198754;
+  }
+  
+  .card-body p {
+    font-size: 0.95rem;
+  }
+
+  /* Media Queries */
+  @media (max-width: 768px) {
+    .navbar-brand span {
+      font-size: 1.5rem;
+    }
+  
+    .btn-lg {
+      font-size: 1rem;
+      padding: 0.75rem 1.5rem;
+    }
+  
+    .card-body {
+      padding: 1.5rem;
+    }
+  }
+  

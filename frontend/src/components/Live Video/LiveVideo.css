@@ -1,0 +1,51 @@
+.card {
+    border-radius: 15px;
+  }
+  
+  .card-body {
+    padding: 30px;
+  }
+  
+  .list-group-item {
+    background-color: #f9f9f9;
+    border: none;
+    margin-bottom: 5px;
+    padding: 15px;
+    border-radius: 8px;
+  }
+  
+  .text-danger {
+    color: #d9534f !important;
+  }
+  
+  .no-hover {
+    transition: none !important;
+    box-shadow: none !important;
+    transform: none !important;
+  }
+  
+  .no-hover:hover {
+    box-shadow: none !important;
+    transform: none !important;
+    cursor: default !important;
+  }
+  .bg-gradient {
+    background: linear-gradient(to bottom, #007bff, #00c851);
+    color: white;
+  }
+  
+  .avatar {
+    font-size: 1.25rem;
+    font-weight: bold;
+  }
+  
+  .list-group-item {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .list-group-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  
